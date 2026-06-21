@@ -1,0 +1,10 @@
+{
+  "name": "GameZone — Компьютерный клуб",
+  "short_name": "GameZone",
+  "description": "Компьютерный клуб с 5 игровыми ПК",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#0a0e17",
+  "lang": "ru"
+}
